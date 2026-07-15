@@ -1,0 +1,40 @@
+{
+  "appid": "wx47aabc068e16176c",
+  "projectname": "vedic-chart-miniapp",
+  "compileType": "miniprogram",
+  "libVersion": "latest",
+  "setting": {
+    "useCompilerPlugins": [
+      "typescript"
+    ],
+    "minified": true,
+    "urlCheck": false,
+    "enhance": true,
+    "postcss": true,
+    "es6": false,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "condition": false,
+    "swc": false,
+    "disableSWC": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "srcMiniprogramRoot": "./",
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "editorSetting": {}
+}

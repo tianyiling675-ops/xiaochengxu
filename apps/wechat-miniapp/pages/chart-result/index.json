@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "排盘结果",
+  "usingComponents": {
+    "planet-table": "/components/planet-table/index",
+    "house-table": "/components/house-table/index",
+    "dasha-summary": "/components/dasha-summary/index",
+    "transit-table": "/components/transit-table/index",
+    "calculation-settings-card": "/components/calculation-settings-card/index",
+    "location-summary-card": "/components/location-summary-card/index"
+  }
+}

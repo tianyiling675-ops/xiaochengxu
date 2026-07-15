@@ -1,0 +1,8 @@
+<view class="section">
+  <view class="section-title">计算设置</view>
+  <view class="section-caption">Settings</view>
+  <view class="field" wx:for="{{rows}}" wx:key="label">
+    <view class="label">{{item.label}}</view>
+    <view class="value">{{item.value}}</view>
+  </view>
+</view>

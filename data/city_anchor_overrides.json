@@ -1,0 +1,52 @@
+{
+  "version": "2026-07-10",
+  "coordinateOrder": "latitude,longitude",
+  "items": {
+    "110000": {
+      "provinceName": "北京市",
+      "cityName": "北京市",
+      "cityAdcode": "110000",
+      "timezoneId": "Asia/Shanghai",
+      "anchors": [
+        {"anchorId": "110000_center", "label": "中心城区", "latitude": 39.9042, "longitude": 116.4074, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "110000_east", "label": "东部", "latitude": 39.91, "longitude": 116.65, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "110000_west", "label": "西部", "latitude": 39.914, "longitude": 116.2, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "110000_south", "label": "南部", "latitude": 39.75, "longitude": 116.4, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "110000_north", "label": "北部", "latitude": 40.08, "longitude": 116.4, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"}
+      ]
+    },
+    "310000": {
+      "provinceName": "上海市",
+      "cityName": "上海市",
+      "cityAdcode": "310000",
+      "timezoneId": "Asia/Shanghai",
+      "anchors": [
+        {"anchorId": "310000_center", "label": "中心城区", "latitude": 31.2304, "longitude": 121.4737, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "310000_east", "label": "东部", "latitude": 31.22, "longitude": 121.72, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "310000_west", "label": "西部", "latitude": 31.2, "longitude": 121.25, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"}
+      ]
+    },
+    "440100": {
+      "provinceName": "广东省",
+      "cityName": "广州市",
+      "cityAdcode": "440100",
+      "timezoneId": "Asia/Shanghai",
+      "anchors": [
+        {"anchorId": "440100_center", "label": "中心城区", "latitude": 23.1291, "longitude": 113.2644, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "440100_east", "label": "东部", "latitude": 23.12, "longitude": 113.45, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "440100_west", "label": "西部", "latitude": 23.13, "longitude": 113.1, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"}
+      ]
+    },
+    "510100": {
+      "provinceName": "四川省",
+      "cityName": "成都市",
+      "cityAdcode": "510100",
+      "timezoneId": "Asia/Shanghai",
+      "anchors": [
+        {"anchorId": "510100_center", "label": "中心城区", "latitude": 30.5728, "longitude": 104.0668, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "510100_south", "label": "南部", "latitude": 30.45, "longitude": 104.06, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"},
+        {"anchorId": "510100_west", "label": "西部", "latitude": 30.67, "longitude": 103.92, "precisionLevel": "city_anchor", "coordinateSource": "manual_anchor"}
+      ]
+    }
+  }
+}

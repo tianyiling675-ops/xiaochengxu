@@ -1,0 +1,18 @@
+services:
+  chart-api:
+    build:
+      context: .
+      dockerfile: services/chart-api/Dockerfile
+    image: vedic-chart-api:0.1.0
+    restart: unless-stopped
+    environment:
+      CHART_API_VERSION: ${CHART_API_VERSION:-0.1.0}
+      CHART_API_CALCULATOR_COMMIT: ${CHART_API_CALCULATOR_COMMIT:-64691ead9f29e9d0c2248b6459a37f3963c38883}
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5).read()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s

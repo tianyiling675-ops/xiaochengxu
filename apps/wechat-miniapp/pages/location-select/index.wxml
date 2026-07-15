@@ -1,0 +1,55 @@
+<view class="page page-with-bottom">
+  <view class="hero-panel">
+    <view class="eyebrow">STEP 02</view>
+    <view class="hero-title">出生地点</view>
+    <view class="hero-subtitle">从地点目录选择排盘坐标锚点</view>
+    <view class="workflow-strip">
+      <view class="workflow-step is-done">
+        <view class="workflow-index">01</view>
+        <view class="workflow-label">出生</view>
+      </view>
+      <view class="workflow-step is-active">
+        <view class="workflow-index">02</view>
+        <view class="workflow-label">地点</view>
+      </view>
+      <view class="workflow-step">
+        <view class="workflow-index">03</view>
+        <view class="workflow-label">结果</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">出生地点</view>
+    <view class="section-caption">Location Anchor</view>
+    <picker mode="selector" range="{{provinceNames}}" value="{{provinceIndex}}" bindchange="onProvinceChange">
+      <view class="field picker-field">
+        <view class="label">省份</view>
+        <view class="value">{{selectedProvinceText}}</view>
+        <view class="chevron">></view>
+      </view>
+    </picker>
+    <picker mode="selector" range="{{cityNames}}" value="{{cityIndex}}" bindchange="onCityChange">
+      <view class="field picker-field">
+        <view class="label">城市</view>
+        <view class="value">{{selectedCityText}}</view>
+        <view class="chevron">></view>
+      </view>
+    </picker>
+    <picker mode="selector" range="{{anchorLabels}}" value="{{anchorIndex}}" bindchange="onAnchorChange">
+      <view class="field picker-field">
+        <view class="label">范围</view>
+        <view class="value">{{selectedAnchorText}}</view>
+        <view class="chevron">></view>
+      </view>
+    </picker>
+  </view>
+
+  <view class="notice-line">地点坐标由本地目录提供，后端会校验城市和锚点。</view>
+
+  <view class="bottom-action">
+    <button class="primary-button" loading="{{loading}}" disabled="{{loading}}" bindtap="submit">
+      {{submitLabel}}
+    </button>
+  </view>
+</view>

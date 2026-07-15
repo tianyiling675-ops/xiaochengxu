@@ -1,0 +1,45 @@
+<view class="page page-with-bottom">
+  <view class="hero-panel">
+    <view class="eyebrow">STEP 01</view>
+    <view class="hero-title">出生信息</view>
+    <view class="hero-subtitle">以精确时间生成基础星盘数据</view>
+    <view class="workflow-strip">
+      <view class="workflow-step is-active">
+        <view class="workflow-index">01</view>
+        <view class="workflow-label">出生</view>
+      </view>
+      <view class="workflow-step">
+        <view class="workflow-index">02</view>
+        <view class="workflow-label">地点</view>
+      </view>
+      <view class="workflow-step">
+        <view class="workflow-index">03</view>
+        <view class="workflow-label">结果</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">出生信息</view>
+    <view class="section-caption">Birth Data</view>
+    <picker mode="date" value="{{date}}" bindchange="onDateChange">
+      <view class="field picker-field">
+        <view class="label">出生日期</view>
+        <view class="value">{{dateText}}</view>
+        <view class="chevron">></view>
+      </view>
+    </picker>
+    <picker mode="time" value="{{time}}" bindchange="onTimeChange">
+      <view class="field picker-field">
+        <view class="label">出生时间</view>
+        <view class="value">{{timeText}}</view>
+        <view class="chevron">></view>
+      </view>
+    </picker>
+  </view>
+  <view class="notice-line">时间必须精确到分钟；暂不支持未知时间。</view>
+
+  <view class="bottom-action">
+    <button class="primary-button" bindtap="goNext">下一步：选择出生地点</button>
+  </view>
+</view>

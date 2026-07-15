@@ -1,0 +1,9 @@
+services:
+  chart-api:
+    build:
+      context: .
+      dockerfile: services/chart-api/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      CHART_API_VERSION: "0.1.0"

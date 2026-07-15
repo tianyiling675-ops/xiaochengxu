@@ -1,0 +1,28 @@
+<view class="section">
+  <view class="section-title">当前过运</view>
+  <block wx:if="{{transits}}">
+    <view class="section-caption">Calculated At：{{calculatedAt}}</view>
+    <view class="transit-list">
+      <view class="transit-card" wx:for="{{rows}}" wx:key="id">
+        <view class="transit-main">
+          <view>
+            <view class="transit-name">{{item.nameText}}</view>
+            <view class="transit-position">{{item.positionText}}</view>
+          </view>
+          <view class="transit-status">{{item.statusText}}</view>
+        </view>
+        <view class="fact-grid">
+          <view class="fact">
+            <view class="fact-label">相对上升</view>
+            <view class="fact-value">{{item.houseFromLagnaText}}</view>
+          </view>
+          <view class="fact">
+            <view class="fact-label">相对月亮</view>
+            <view class="fact-value">{{item.houseFromMoonText}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </block>
+  <view class="hint" wx:else>—</view>
+</view>

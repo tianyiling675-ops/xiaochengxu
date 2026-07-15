@@ -1,0 +1,30 @@
+.dasha-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.dasha-card {
+  padding: 20rpx;
+  border: 1rpx solid #e7e2f3;
+  border-radius: 16rpx;
+  background: #fbfaff;
+}
+
+.dasha-card + .dasha-card {
+  margin-top: 14rpx;
+}
+
+.dasha-label {
+  color: #766f92;
+  font-size: 23rpx;
+  line-height: 1.35;
+}
+
+.dasha-value {
+  margin-top: 8rpx;
+  color: #19172f;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.4;
+  word-break: break-all;
+}

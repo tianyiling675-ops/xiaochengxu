@@ -1,0 +1,28 @@
+<view class="section">
+  <view class="section-title">行星位置</view>
+  <view class="planet-list">
+    <view class="planet-card" wx:for="{{rows}}" wx:key="id">
+      <view class="planet-main">
+        <view>
+          <view class="planet-name">{{item.nameZh}} {{item.nameEn}}</view>
+          <view class="planet-position">{{item.positionText}}</view>
+        </view>
+        <view class="planet-status">{{item.statusText}}</view>
+      </view>
+      <view class="fact-grid">
+        <view class="fact">
+          <view class="fact-label">宫位</view>
+          <view class="fact-value">{{item.houseText}}</view>
+        </view>
+        <view class="fact">
+          <view class="fact-label">星宿</view>
+          <view class="fact-value">{{item.nakshatraText}}</view>
+        </view>
+        <view class="fact">
+          <view class="fact-label">Pada</view>
+          <view class="fact-value">{{item.padaText}}</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/birth-input/index",
+    "pages/location-select/index",
+    "pages/chart-result/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "吠陀星盘",
+    "navigationBarBackgroundColor": "#211a46",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f4f2fb"
+  },
+  "networkTimeout": {
+    "request": 120000
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

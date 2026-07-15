@@ -1,0 +1,17 @@
+<view class="section">
+  <view class="section-title">当前大运/小运</view>
+  <view class="section-caption">Vimshottari Dasha</view>
+  <block wx:if="{{dashas}}">
+    <view class="dasha-grid">
+      <view class="dasha-card">
+        <view class="dasha-label">Mahadasha</view>
+        <view class="dasha-value">{{mahadashaText}}</view>
+      </view>
+      <view class="dasha-card">
+        <view class="dasha-label">Antardasha</view>
+        <view class="dasha-value">{{antardashaText}}</view>
+      </view>
+    </view>
+  </block>
+  <view class="hint" wx:else>—</view>
+</view>

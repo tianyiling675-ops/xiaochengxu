@@ -1,0 +1,20 @@
+<view class="section">
+  <view class="section-title">出生地点</view>
+  <view class="section-caption">Location</view>
+  <view class="field">
+    <view class="label">省份</view>
+    <view class="value">{{location.provinceName}}</view>
+  </view>
+  <view class="field">
+    <view class="label">城市</view>
+    <view class="value">{{location.cityName}}</view>
+  </view>
+  <view class="field">
+    <view class="label">范围</view>
+    <view class="value">{{location.displayLabel}}</view>
+  </view>
+  <view class="field">
+    <view class="label">时区</view>
+    <view class="value">{{location.timezoneId}}</view>
+  </view>
+</view>

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+vedic-calc-env/
+node_modules/
+dist/
+build/
+*.log
+*.pid
+.env
+.env.*
+apps/wechat-miniapp/project.private.config.json
+vendor/vedic-calculator/venv/
+services/chart-api/.venv/
+!/.env.example

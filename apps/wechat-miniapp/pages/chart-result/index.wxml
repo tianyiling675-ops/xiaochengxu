@@ -1,0 +1,99 @@
+<view class="page" wx:if="{{result}}">
+  <view class="hero-panel result-hero">
+    <view class="eyebrow">RESULT</view>
+    <view class="hero-title">排盘结果</view>
+    <view class="hero-subtitle">{{result.chartId}}</view>
+    <view class="workflow-strip">
+      <view class="workflow-step is-done">
+        <view class="workflow-index">01</view>
+        <view class="workflow-label">出生</view>
+      </view>
+      <view class="workflow-step is-done">
+        <view class="workflow-index">02</view>
+        <view class="workflow-label">地点</view>
+      </view>
+      <view class="workflow-step is-active">
+        <view class="workflow-index">03</view>
+        <view class="workflow-label">结果</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">出生信息</view>
+    <view class="section-caption">Input</view>
+    <view class="field">
+      <view class="label">日期</view>
+      <view class="value">{{result.birth.inputDate}}</view>
+    </view>
+    <view class="field">
+      <view class="label">时间</view>
+      <view class="value">{{result.birth.inputTime}}</view>
+    </view>
+  </view>
+
+  <location-summary-card location="{{result.location}}"></location-summary-card>
+  <calculation-settings-card settings="{{result.calculationSettings}}"></calculation-settings-card>
+
+  <view class="section" wx:if="{{result.lagna}}">
+    <view class="section-title">Lagna</view>
+    <view class="section-caption">Ascendant</view>
+    <view class="field">
+      <view class="label">星座</view>
+      <view class="value">{{lagnaPositionText}}</view>
+    </view>
+    <view class="field">
+      <view class="label">星宿</view>
+      <view class="value">{{lagnaNakshatraText}}</view>
+    </view>
+  </view>
+
+  <planet-table planets="{{result.planets}}"></planet-table>
+  <house-table houses="{{result.houses}}"></house-table>
+  <dasha-summary dashas="{{result.dashas}}"></dasha-summary>
+  <transit-table transits="{{result.transits}}"></transit-table>
+
+  <view class="section">
+    <view class="section-title">校验信息</view>
+    <view class="section-caption">Validation</view>
+    <view class="validation-list">
+      <view class="validation-row" wx:for="{{validationRows}}" wx:key="label">
+        <view class="validation-label">{{item.label}}</view>
+        <view class="validation-value">{{item.value}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section" wx:if="{{hasWarnings}}">
+    <view class="section-title">Warnings</view>
+    <view class="hint" wx:for="{{result.warnings}}" wx:key="*this">{{item}}</view>
+  </view>
+
+  <button class="secondary-button" bindtap="clearResult">清除本地结果</button>
+</view>
+
+<view class="page" wx:else>
+  <view class="hero-panel">
+    <view class="eyebrow">EMPTY</view>
+    <view class="hero-title">暂无结果</view>
+    <view class="hero-subtitle">请先完成出生信息和地点选择</view>
+    <view class="workflow-strip">
+      <view class="workflow-step">
+        <view class="workflow-index">01</view>
+        <view class="workflow-label">出生</view>
+      </view>
+      <view class="workflow-step">
+        <view class="workflow-index">02</view>
+        <view class="workflow-label">地点</view>
+      </view>
+      <view class="workflow-step">
+        <view class="workflow-index">03</view>
+        <view class="workflow-label">结果</view>
+      </view>
+    </view>
+  </view>
+  <view class="section">
+    <view class="section-title">暂无结果</view>
+    <view class="hint">请先完成出生信息和地点选择。</view>
+  </view>
+</view>

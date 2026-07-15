@@ -1,0 +1,7 @@
+.primary-button[disabled] {
+  opacity: 0.65;
+}
+
+.section {
+  margin-top: 4rpx;
+}

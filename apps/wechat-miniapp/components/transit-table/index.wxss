@@ -1,0 +1,82 @@
+.hint {
+  margin-bottom: 16rpx;
+}
+
+.transit-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16rpx;
+}
+
+.transit-card {
+  padding: 22rpx;
+  border: 1rpx solid #ded9ef;
+  border-radius: 16rpx;
+  background: #fbfaff;
+}
+
+.transit-card + .transit-card {
+  margin-top: 16rpx;
+}
+
+.transit-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 16rpx;
+  border-bottom: 1rpx solid #ece8f7;
+}
+
+.transit-name {
+  color: #19172f;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.transit-position {
+  margin-top: 6rpx;
+  color: #615b78;
+  font-size: 26rpx;
+  line-height: 1.35;
+}
+
+.transit-status {
+  flex: 0 0 auto;
+  min-width: 72rpx;
+  margin-left: 20rpx;
+  padding: 6rpx 12rpx;
+  border-radius: 999rpx;
+  background: #ebe8f7;
+  color: #4b36a3;
+  font-size: 24rpx;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.fact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 9rpx -7rpx -7rpx;
+}
+
+.fact {
+  flex: 1 1 210rpx;
+  min-width: 0;
+  margin: 7rpx;
+}
+
+.fact-label {
+  color: #766f92;
+  font-size: 22rpx;
+  line-height: 1.3;
+}
+
+.fact-value {
+  margin-top: 4rpx;
+  color: #19172f;
+  font-size: 26rpx;
+  font-weight: 600;
+  line-height: 1.35;
+}

@@ -1,0 +1,13 @@
+<view class="section">
+  <view class="section-title">十二宫</view>
+  <view class="section-caption">Whole Sign Houses</view>
+  <view class="house-list">
+    <view class="house-row" wx:for="{{rows}}" wx:key="house">
+      <view class="house-index">第{{item.house}}宫</view>
+      <view class="house-main">
+        <view class="house-sign">{{item.signText}}</view>
+        <view class="house-occupants">{{item.occupantsText}}</view>
+      </view>
+    </view>
+  </view>
+</view>
